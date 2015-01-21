@@ -46,7 +46,7 @@ create models, and models are sent to the view.
 <dependency>
   <groupId>net.javapla.jawn</groupId>
   <artifactId>jawn</artifactId>
-  <version>0.1.2</version>
+  <version>0.1.3</version>
 </dependency>
 ```
 

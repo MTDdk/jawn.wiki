@@ -1,4 +1,3 @@
-# Views
 As is custom in the MVC framework, the *view* part is split into
 *layouts*, which can contain *templates*.
 

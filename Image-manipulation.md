@@ -1,4 +1,3 @@
-# Image manipulation
 
 Integrated into **jawn** is the ability to do some simple image manipulations.
 

@@ -1,4 +1,3 @@
-# Structure of a jawn project
 
 ## Typical structure of a jawn project
 ```

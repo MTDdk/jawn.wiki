@@ -1,5 +1,3 @@
-# Application wide context
-
 Sometimes you need to have some state shared for the lifetime of the application,
 and this is done by using the `AppContext` in the `app.config.AppBootstrap`:
 

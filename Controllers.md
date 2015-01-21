@@ -1,5 +1,3 @@
-# Controllers
-
 Controllers are the heart of the application, and are used to process HTTP requests and form the appropriate responses.
 Much inspired by *Grails* and works to some extend like *Spring Controllers*
 
