@@ -1,4 +1,4 @@
-As dependency injection is a central part of many application does **jawn** naturally also support this
+As dependency injection is a central part of many applications, **jawn** naturally also supports this
 by using [Google Guice](https://github.com/google/guice/wiki/Motivation). 
 How to use *Guice* in all its glory can be read in the documentation for it.
 
