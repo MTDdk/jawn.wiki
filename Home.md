@@ -21,10 +21,6 @@ deploy the service either as a self-contained service or as a part of a containe
 
 This framework combines a series of other tools in the attempt to reach these goals.
 
-## Introduction
-**jawn** utilises the typical MVC structure, where all logic is handled in the controllers, controllers
-create models, and models are sent to the view.
-
 
 ## Get it
 

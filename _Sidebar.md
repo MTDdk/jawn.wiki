@@ -1,6 +1,9 @@
+* Preface
+  * [Introduction](Introduction)
+  * [Quick overview](Structure-of-a-jawn-project)
+
 * Documentation
   * [Getting started](Getting-started)
-  * [Structure of a jawn project](Structure-of-a-jawn-project)
   * [Controllers](Controllers)
   * [Dependency injection](Dependency-injection)
   * [Views](Views)
