@@ -1,6 +1,6 @@
 * Preface
   * [Introduction](Introduction)
-  * [Quick overview](Structure-of-a-jawn-project)
+  * [Quick overview](Quick-overview)
 
 * Documentation
   * [Getting started](Getting-started)
