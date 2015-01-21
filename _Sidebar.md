@@ -1,7 +1,6 @@
 * Preface
   * [Introduction](Introduction)
   * [Quick overview](Quick-overview)
-
 * Documentation
   * [Getting started](Getting-started)
   * [Controllers](Controllers)
