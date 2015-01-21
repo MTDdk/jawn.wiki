@@ -26,19 +26,6 @@ This framework combines a series of other tools in the attempt to reach these go
 create models, and models are sent to the view.
 
 
-
-
-## Documentation
-* [Getting started](Getting-started)
-* [Structure of a jawn project](Structure-of-a-jawn-project)
-* [Controllers](Controllers)
-* [Dependency injection](Dependency-injection)
-* [Views](Views)
-* [Image manipulation](Image-manipulation)
-* [Configuration](Configuration-options)
-* [Environments](Environments)
-* [Application wide context](Application-wide-context)
-
 ## Get it
 
 ### Maven
