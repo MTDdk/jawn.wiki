@@ -37,7 +37,7 @@ create models, and models are sent to the view.
 * [Image manipulation](docs/imagemanipulation.md)
 * [Configuration](docs/configuration.md)
 * [Environments](docs/environments.md)
-* [Application wide context](docs/appcontext.md)
+* [Application wide context](Application-wide-context)
 
 ## Get it
 
