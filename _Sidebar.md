@@ -16,3 +16,7 @@
   * [Environments](Environments)
   * [Application wide context](Application-wide-context)
     * [Localisation](Application-wide-context#localisation)
+* Running it
+  * [Using Jetty](Using-Jetty)
+    * [Embedding](Using-Jetty)
+    * [Gradle](Using-Jetty)

@@ -15,8 +15,8 @@ platform with all the features I thought a web framework should have:
 * **Exert convention over configuration**. Whenever the framework needs guidance it ought to be by convention - hopefully this will increase readability.
 * **Keep close to Java standards**. The framework is useless if it is just another language you have to learn,
 and is not something you can use in an existing environment/container.
-* **Commonly needed functionality in one place**. I often have the need for image manipulation, JSON marshalling, AJAX, and many other things.
-* **Extremely close to full stack web development**. The development has to be seamless, and should possible to 
+* **Commonly needed functionality in one place**. I often have the need for image manipulation, JSON-marshalling, AJAX, and many other things.
+* **Extremely close to full stack web development**. The development has to be seamless, and it should be possible to 
 deploy the service either as a self-contained service or as a part of a container.
 
 This framework combines a series of other tools in the attempt to reach these goals.
