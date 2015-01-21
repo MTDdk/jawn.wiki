@@ -13,7 +13,7 @@ by equally various templates enveloped by the *layout*.
 and every example is therefore using that syntax.
 
 The framework exposes some of the possible configurations of the template engine, like [adaptors](https://theantlrguy.atlassian.net/wiki/display/ST4/Model+adaptors) and [renderers](https://theantlrguy.atlassian.net/wiki/display/ST4/Renderers). 
-Read more of the configuration in [Configuration](configuration)
+Read more of the configuration in [Configuration](Configuration)
 
 The original usage of [FreeMarker](http://freemarker.org/) is still somewhat supported, however, it has to be enabled.
 (This has not yet been tested or documented)
