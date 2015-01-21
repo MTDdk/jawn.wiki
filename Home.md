@@ -29,14 +29,14 @@ create models, and models are sent to the view.
 
 
 ## Documentation
-* [Getting started](docs/getting_started.md)
-* [Structure of a jawn project](docs/structure_of_jawn_project.md)
-* [Controllers](docs/controllers.md)
-* [Dependency injection](docs/dependency_injection.md)
-* [Views](docs/views.md)
-* [Image manipulation](docs/imagemanipulation.md)
-* [Configuration](docs/configuration.md)
-* [Environments](docs/environments.md)
+* [Getting started](Getting-started)
+* [Structure of a jawn project](Structure-of-a-jawn-project)
+* [Controllers](Controllers)
+* [Dependency injection](Dependency-injection)
+* [Views](Views)
+* [Image manipulation](Image-manipulation)
+* [Configuration](Configuration-options)
+* [Environments](Environments)
 * [Application wide context](Application-wide-context)
 
 ## Get it
