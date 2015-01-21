@@ -168,7 +168,7 @@ The keyword **site** is reserved in the layouts and will always be overridden if
 
 It contains the following properties:
 * `site.content` - the placeholder of the template. If templates are used in your application, this should always be present in your layout.
-* `site.language` - if enabled in [AppContext](appcontext.md)
+* `site.language` - if enabled in [AppContext](Application-wide-context)
 
 
 If provided in the [site.json](#sitejson):
