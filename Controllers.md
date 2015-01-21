@@ -77,7 +77,7 @@ public class LocalMoviesController extends AppController {}
 `=> http://host:port/danish/local_movies` *or* `http://host:port/danish/local-movies`
 
 ## Views
-Much on how controller actions are mapped to views can be studied in the [views documentation](views.md#action-to-template-mapping).
+Much on how controller actions are mapped to views can be studied in the [views documentation](Views#action-to-template-mapping).
 
 ### Passing data to views
 Every controller action has the method `view(name, value)`, which is used to send data of any type to the view.

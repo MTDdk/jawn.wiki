@@ -35,13 +35,13 @@
 All configuration is done in code located in `app.config`.
 The `AppBootstrap.java` is the only required as this is where the most vital configuration is set.
 Even though no configuration is essential, this class still needs to be present for running the framework.
-More in [AppContext](appcontext.md)
+More in [AppContext](Application-wide-context)
 
 Other configuration classes can be added for controlling URL-routes, database connections, or special behaviour of controllers.
 
 
 
-## [Controllers](controllers.md)
+## [Controllers](Controllers)
 The *controller* part of MVC, always located in the package structure `app.controllers`.
 
 The naming convention is to always end a controller with **Controller** and extending `AppController`.
@@ -51,7 +51,7 @@ This is what the framework is looking for.
 The *model* part of MVC, normally placed in the `app.models` but is not bound to this location.
 Contrary to the *configuration* and *controllers*, the placement of *models* are not dictated by the framework.
 
-## [Views](views.md)
+## [Views](Views)
 The *view* part of MVC, ordered in subfolders within the `WEB-INF/views` named as their respective controllers.
 It is essential for the naming of controllers and their corresponding views to be named identically as the view is looked up
 on basis of the name of the controller.
