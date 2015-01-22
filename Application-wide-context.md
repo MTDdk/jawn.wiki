@@ -4,7 +4,7 @@ and this is done by using the `AppContext` in the `app.config.AppBootstrap`:
 ```java
 public class AppBootstrap extends Bootstrap {
     public void init(AppContext context) {
-        context.set("framework_name", "JavaWebPlanet");
+        context.set("framework_name", "java-web-planet");
     }
 }
 ```

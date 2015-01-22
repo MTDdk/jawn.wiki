@@ -8,7 +8,8 @@
   * [Views](Views)
   * [Image manipulation](Image-manipulation)
   * [Configuration](Configuration-options)
-  * [Environments](Environments)
+    * [Routing](Routing)
+    * [Environments](Environments)
   * [Application wide context](Application-wide-context)
     * [Localisation](Application-wide-context#localisation)
 * Setting up servers
