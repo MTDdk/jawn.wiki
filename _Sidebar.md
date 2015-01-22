@@ -1,3 +1,4 @@
+* [Home](Home)
 * Preface
   * [Introduction](Introduction)
   * [Quick overview](Quick-overview)
@@ -10,6 +11,7 @@
   * [Configuration](Configuration-options)
     * [Routing](Routing)
     * [Environments](Environments)
+    * [StringTemplate](StringTemplate)
   * [Application wide context](Application-wide-context)
     * [Localisation](Application-wide-context#localisation)
 * Setting up servers

@@ -47,7 +47,7 @@ The naming convention is to always end a controller with **Controller** and exte
 This is what the framework is looking for.
 
 ## Models
-The *model* part of MVC, normally placed in the `app.models` but is not bound to this location.
+The *model* part of MVC, normally placed in the `app.models`. While this is not a requirement, it is, however, encouraged convention.
 Contrary to the *configuration* and *controllers*, the placement of *models* are not dictated by the framework.
 
 ## [Views](Views)
