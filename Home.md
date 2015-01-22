@@ -23,6 +23,7 @@ This framework combines a series of other tools in the attempt to reach these go
 
 
 ## Get it
+Current version: [![Maven Central](https://maven-badges.herokuapp.com/maven-central/net.javapla.jawn/jawn/badge.svg)](https://maven-badges.herokuapp.com/maven-central/net.javapla.jawn/jawn)
 
 ### Maven
 ```xml
