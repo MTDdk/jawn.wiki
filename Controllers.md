@@ -215,8 +215,17 @@ public class MovieController extends AppController {
 		// do work
 		respond().text("went fine").contentType("text/plain");
 	}
+	
+	public void getTitle() {
+		// fetch
+		respond().text("The movie title is: {0}", movie.title);
+	}
 }
 ```
+The `respond().text()` always sets the content-type to "text/plain" per default, but it is possible
+to alter it.
+Besides this, the method is overloaded, so you can use it as a formatted text
+with arguments injected at runtime.
 
 #### JSON
 ```java
