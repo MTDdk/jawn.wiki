@@ -29,13 +29,13 @@ This framework combines a series of other tools in the attempt to reach these go
 <dependency>
   <groupId>net.javapla.jawn</groupId>
   <artifactId>jawn</artifactId>
-  <version>0.1.3</version>
+  <version>0.1.4</version>
 </dependency>
 ```
 
 ### Gradle
 ```groovy
-compile 'net.javapla.jawn:jawn:0.1.3'
+compile 'net.javapla.jawn:jawn:0.1.4'
 ```
 
 
