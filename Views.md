@@ -161,6 +161,10 @@ webapp/WEB-INF/views/some/index.html.st
 
 A layout should most often contain a `$site.content$` where the controller template will be injected.
 
+### Other types than HTML
+Views are not necessarily bound to rendering of HTML, it can be of any type like Markdown, XML
+and even Java files. Only thing to keep in mind is, that convention at this point dictates naming the layout
+`index.html.st`. Templates can of course still just have simple names: `java-class.st`, `mail_xml_render.st`, etc.
 
 ## Reserved keyword
 The keyword **site** is reserved in the layouts and will always be overridden if used by the user.

@@ -53,29 +53,31 @@ If the controller is placed in a subpackage, then this is reflected in the URL t
 
 ```java
 package app.controllers;
-public class MovieController extends AppController {} => http://host:port/movie
+public class MovieController extends AppController {}
+ => http://host:port/movie
 ```
 ```java
 package app.controllers.sub;
-public class HelloController extends AppController {} => http://host:port/sub/hello
+public class HelloController extends AppController {}
+ => http://host:port/sub/hello
 ```
 
-Furthermore, the *CamelCase* naming of a controller is interchangeable translated to *underscore_case* **or** *hyphen-case* in the URL:
+Furthermore, the *CamelCase* naming of a controller is interchangeable translated into *underscore_case* **or** *hyphen-case* in the URL:
 ```java
 package app.controllers;
 public class WhatIsUpController extends AppController {} 
 ```
-`=> http://host:port/what_is_up` *or* `http://host:port/what-is-up`
+` => http://host:port/what_is_up` *or* `http://host:port/what-is-up`
 
 Another example:
 ```java
 package app.controllers.danish;
 public class LocalMoviesController extends AppController {}
 ```
-`=> http://host:port/danish/local_movies` *or* `http://host:port/danish/local-movies`
+` => http://host:port/danish/local_movies` *or* `http://host:port/danish/local-movies`
 
 ## Views
-Much on how controller actions are mapped to views can be studied in the [views documentation](Views#action-to-template-mapping).
+More on how controller actions are mapped to views can be studied in the [views documentation](Views#action-to-template-mapping).
 
 ### Passing data to views
 Every controller action has the method `view(name, value)`, which is used to send data of any type to the view.
@@ -112,7 +114,7 @@ public class MovieController extends AppController {
 
 ### All parameters
 A simple method for getting all parameters is `params()`. It returns a `MultiList`, which has some neat properties
-when working with parameters that can essentially be a series of lists.
+when working with parameters that essentially are a map of lists.
 
 The `MultiList` wraps all of this and lets you get the first or last element associated with a given parameter.
 
@@ -206,7 +208,7 @@ public class MovieController extends AppController {
 
 ### Responding
 Often you do not want to respond to an AJAX request, or some other requests, with a view, but instead send some
-minor information instead or information in a different format.
+minor information or information in a different format.
 
 #### Text
 ```java

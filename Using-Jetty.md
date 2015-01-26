@@ -26,7 +26,8 @@ public class JettyMain {
         System.setProperty("jawn.log.request", "true");
         
         if (args.length > 0) {
-            System.setProperty("JAWN_ENV", args[0]); //defaults to development ([development | production])
+        	//defaults to development ([development | production])
+            System.setProperty("JAWN_ENV", args[0]);
             
             String isDevelopment = Boolean.toString("development".equals(args[0]));
             System.setProperty("jawn_reload", isDevelopment);
@@ -58,7 +59,8 @@ public class JettyMain {
         contextHandler.setBaseResource(Resource.newResource("src/main/webapp"));
         
         // disables directory listing
-        contextHandler.setInitParameter("org.eclipse.jetty.servlet.Default.dirAllowed", "false");
+        contextHandler
+        		.setInitParameter("org.eclipse.jetty.servlet.Default.dirAllowed", "false");
         contextHandler.setParentLoaderPriority(true);
         contextHandler.configure();
         
