@@ -1,10 +1,8 @@
-> To be done
 
 Deploying an application of the **jawn** framework into a running Jetty web container
 is simply a matter of creating a *WAR*, which is easily done with either *Gradle* or
 *Maven*, but starting and maintaing a Jetty server is out of the scope of this wiki.
 See [Jettys own documentation](http://www.eclipse.org/jetty/documentation/current/quickstart-running-jetty.html) on this.
-
 
 ## Embedding
 One of the design [mottoes](https://webtide.com/why-choose-jetty/) of Jetty is:
@@ -47,9 +45,14 @@ public class JettyMain {
         // include the framework
         // this is actually what you would set in the web.xml
         FilterHolder filter = contextHandler.addFilter(
-		        			/*The framework*/	RequestDispatcher.class, 
-		     /*It should handle all requests*/	"/*", 
-		        			/*Of all types*/	EnumSet.allOf(DispatcherType.class));
+				        						/*The framework*/
+						        				RequestDispatcher.class,
+						        				
+						        				/*It should handle all requests*/ 
+		     									"/*",
+		     									
+		     									/*Of all types*/
+		        								EnumSet.allOf(DispatcherType.class));
         filter.setInitParameter("root_controller", "index");
         
         // set the context path to just a slash
@@ -76,15 +79,49 @@ public class JettyMain {
 All dependencies used in this example are of course included by standard in the
 framework.
 
+### Parameters
+It can be seen that the framework uses some system variables explained in [environments](Environments).
+
+Furthermore it has to have the default name of the *root controller* set.
+If you are not content with the standard controller named `IndexController`, then change the
+`root_controller` parameter to something else.
+
+
+### Webapp
 Notice that a reference to the `webapp` is set. This could practically be anywhere on the disk.
-If for an example you want the views to be handled by a front-end developer, the `webapp` could
-be placed outside the code to let him make all changes and only upload new HTML when needed.
-This separates the view even more from the code, and new functionality could be hot-swap deployed
-without the need to upload everything within the `webapp` as well.
  
 If a web.xml is present in the `webapp/WEB-INF` then the `contextHandler.addFilter(..)` is not
 necessary - the web.xml handles all of that.
 
 
 ## Gradle
+In the example project [jawn-simple](https://github.com/MTDdk/jawn-simple) it is seen how to use 
+Gradle as project management tool and it can also be used to start up a Jetty containerserver running
+the application.
 
+The server is simply configured in the `build.gradle`:
+
+```gradle
+/* ******************* */
+/*   Jetty webserver   */
+/* ******************* */
+jettyRun {
+	contextPath = ''
+	reload = 'manual' // 'manual' reloads the entire webapp when pressing 'enter'
+	scanIntervalSeconds = 100 // only used with reload = 'automatic'
+	
+	// can be set as environment variables instead
+	System.setProperty("JAWN_ENV","development")
+	System.setProperty("jawn.log.request","true")
+	System.setProperty("jawn_reload","true")
+}
+```
+
+Remember that the system properties can be set as a part of the server environment variables instead,
+if they have to be global for all applications on the server.
+
+### web.xml
+When using a container to host your web application, you must have a web.xml defined
+(conventionally placed at `src/main/webapp/WEB-INF/web.xml`, but configurations can alter this).
+
+An example hereof can be seen in [Configuration options](Configuration-options)

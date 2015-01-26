@@ -4,7 +4,7 @@ servlet container.
 
 You can either use it in an embedded [Tomcat](http://tomcat.apache.org/)
 or [Jetty](http://eclipse.org/jetty/) server, or deploy it as a standard *war*
-configured in `web.xml`.
+configured in `src/main/webapp/WEB-INF/web.xml`.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -35,3 +35,11 @@ when no specific path is provided, like: `http://domain.com/`. In this specific 
 
 
 ## Location of the `webapp`
+Conventionally is placed in `src/main/webapp`, but can practically be anywhere on the disk.
+
+If for an example you want the views to be handled by a front-end developer, the `webapp` could
+be placed outside the code base to let him make all changes and only upload new HTML when needed.
+This separates the view even more from the code, and new functionality could be hot-swap deployed
+without the need to upload everything within the `webapp` as well.
+ 
+The placement of the folder can be seen in [Using Jetty](Using-Jetty#webapp).
