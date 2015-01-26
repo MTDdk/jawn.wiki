@@ -138,18 +138,35 @@ public class MovieController extends AppController {
 
 ### Converting parameters
 Sometimes when redirecting or logging you want to convert the parameters into an URL-ready string
+Calling:
+```
+http://host:port/movie?param1=key1&param1=key12&name=Keegan&first=Carl
+```
+
 ```java
 public class MovieController extends AppController {
 	public void index() {
 		String paramString = paramsAsUrlString();
+		// evaluates to:
+		// ?name=Keegan&param1=key1&param1=key12&first=Carl
 	}
 }
 ```
+Remember that parameters also can be *POST*ed parameters, so a usecase could be, that you wanted to 
+convert these data into URL parameters in order to call a different service or URL.
+
+
 
 
 ## File handling
 
 ### Receiving files
+Sending files to a web application is done by *POST* data, and this is usually some sort of a HTML
+*&lt;form&gt;*. This is represented in the framework as `FormItem`. Of course this kind of data
+can be sent by any means of *POST*ing.
+
+To retrieve all the data from a POST or PUT, use the `multipartFormItems()`.
+
 ```java
 public class MovieController extends AppController {
 	public void postMovieImage() {
@@ -159,11 +176,25 @@ public class MovieController extends AppController {
 		if (!item.empty())
 			image(item).save();
 	}
+	
+	public void postPdf() {
+		MultiList<FormItem> items = multipartFormItems();
+        InputStream stream = items.first("pdf").getInputStream();
+	}
 }
 ```
+With the `MultiList` you can access your data by name. Oftenmost, the data is just simple strings,
+but can be anything like a *file* or a *stream*, and the content can be fetched as *byte[]* or *InputStream*.
+
+In the example, an image with the name '*movieimage*' has been sent to the server, and is wrapped by
+`image(FormItem)`.
+
+For more on the possibilities with images, see [Image manipulation](Image-manipulation).
 
 
 ### Sending files
+Sending a file to the client can be done in multiple ways depending on how the file has been obtained.
+
 ```java
 public class MovieController extends AppController {
 	public void getInfo() {
@@ -186,7 +217,10 @@ public class MovieController extends AppController {
 public class MovieController extends AppController {
 	public void getInfo() {
 		InputStream[] in = /*obtain stream*/;
-		streamOut(in).contentType("application/pdf").header("Expires", "Fri, 31 Dec 1999 23:59:59 GMT").status(200);
+		streamOut(in)
+				.contentType("application/pdf")
+				.header("Expires", "Fri, 31 Dec 1999 23:59:59 GMT")
+				.status(200);
 	}
 }
 ```
