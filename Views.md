@@ -12,7 +12,7 @@ by equally various templates enveloped by the *layout*.
 and every example is therefore using that syntax.
 
 The framework exposes some of the possible configurations of the template engine, like [adaptors](https://theantlrguy.atlassian.net/wiki/display/ST4/Model+adaptors) and [renderers](https://theantlrguy.atlassian.net/wiki/display/ST4/Renderers). 
-Read more of the configuration in [Configuration](Configuration-options)
+Read more of the configuration in [StringTemplate configuration](StringTemplate)
 
 The original usage of [FreeMarker](http://freemarker.org/) is still somewhat supported, however, it has to be enabled.
 (This has not yet been tested or documented)
@@ -164,7 +164,7 @@ A layout should most often contain a `$site.content$` where the controller templ
 ### Other types than HTML
 Views are not necessarily bound to rendering of HTML, it can be of any type like Markdown, XML
 and even Java files. Only thing to keep in mind is, that convention at this point dictates naming the layout
-`index.html.st`. Templates can of course still just have simple names: `java-class.st`, `mail_xml_render.st`, etc.
+`index.html.st`. Templates can of course still keep simple names: `java-class.st`, `mail_xml_render.st`, etc.
 
 ## Reserved keyword
 The keyword **site** is reserved in the layouts and will always be overridden if used by the user.
