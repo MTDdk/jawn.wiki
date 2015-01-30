@@ -47,6 +47,9 @@ like helpers or configurations reside in the package as well.
 Most notably you need to  implement the various `merge(..)` methods. 
 One simple way is to make them chain each other with (what you consider to be) standard values.
 
+Besides this, your manager needs a public constructor, which can either take its own implementation of `AbstractTemplateConfig`
+as its sole argument, or a default no-argument constructor.
+
 ### AbstractTemplateConfig
 This exposes a configuration to the user to configure the renderer.
 
