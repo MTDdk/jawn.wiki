@@ -99,6 +99,40 @@ Year $year$
 Producer $producer$
 ```
 
+### Character Encoding of views
+Sometimes you might need to send a view, or anything else for that matter, to the client, where the encoding of the data
+needs to be something else than standard.
+
+UTF-8 will always be set in [Application context](Application-wide-context) if nothing else is specified by the user,
+but this can be overridden by a single controller likes so:
+```java
+public class MovieController extends AppController {
+	@Override
+    protected String getEncoding() {
+    	return StandardCharsets.ISO_8859_1.toString();
+    	// equivalent to : return "ISO-8859";
+    }
+}
+```
+This will set the encoding for every action of this controller (and subcontrollers).
+
+It is also possible to set the encoding for just a single action:
+```java
+public class MovieController extends AppController {
+	public void getEnc() {
+        encoding("UTF-16");
+        respond().text("Encoding differently");
+    }
+}
+```
+
+The priority is as such in descending order:
+
+* action
+* controller
+* application context
+
+
 ## Request parameters
 Getting, and using, parameters in a web application is essential, and **jawn** exposes a few ways for this.
 First off, *parameter* in this framework covers both URL parameters and *POST*ed data.
