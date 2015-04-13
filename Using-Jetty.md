@@ -21,8 +21,6 @@ public class JettyMain {
     private static final int DEFAULT_PORT = 20007;
     
     public static void main(String... args) throws Exception {
-        System.setProperty("jawn.log.request", "true");
-        
         if (args.length > 0) {
         	//defaults to development ([development | production])
             System.setProperty("JAWN_ENV", args[0]);
@@ -45,14 +43,14 @@ public class JettyMain {
         // include the framework
         // this is actually what you would set in the web.xml
         FilterHolder filter = contextHandler.addFilter(
-				        						/*The framework*/
-						        				RequestDispatcher.class,
-						        				
-						        				/*It should handle all requests*/ 
-		     									"/*",
-		     									
-		     									/*Of all types*/
-		        								EnumSet.allOf(DispatcherType.class));
+			/*The framework*/
+			RequestDispatcher.class,
+			
+			/*It should handle all requests*/ 
+			"/*",
+			
+			/*Of all types*/
+			EnumSet.allOf(DispatcherType.class));
         filter.setInitParameter("root_controller", "index");
         
         // set the context path to just a slash
@@ -63,7 +61,7 @@ public class JettyMain {
         
         // disables directory listing
         contextHandler
-        		.setInitParameter("org.eclipse.jetty.servlet.Default.dirAllowed", "false");
+    		.setInitParameter("org.eclipse.jetty.servlet.Default.dirAllowed", "false");
         contextHandler.setParentLoaderPriority(true);
         contextHandler.configure();
         
@@ -112,7 +110,6 @@ jettyRun {
 	
 	// can be set as environment variables instead
 	System.setProperty("JAWN_ENV","development")
-	System.setProperty("jawn.log.request","true")
 	System.setProperty("jawn_reload","true")
 }
 ```

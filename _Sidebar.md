@@ -9,6 +9,7 @@
   * [Views](Views)
   * [Configuration](Configuration-options)
     * [Routing](Routing)
+    * [Filters](Filters)
     * [Environments](Environments)
     * [StringTemplate](StringTemplate)
     * [Template engines](Template-engines)

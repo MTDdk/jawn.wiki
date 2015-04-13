@@ -12,8 +12,8 @@ in order to prevent the need for constant re-deploy / restart of server.
 This is a built-in functionality activated by specifying another system property / environment variable
 `jawn_reload` to `true`.
 
-It is generally also encouraged to set the property `jawn.log.request` to `true`
-as this enables a short statement in the log of every request.
+It is generally also encouraged to use one of the `LogRequest*Filters` ([Filters](Filters)) as they outputs
+short statements in the log of every request.
 
 ## Running server
 See the [Using Jetty](Using-Jetty) for a more concise survey on how to set these
