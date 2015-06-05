@@ -87,7 +87,7 @@ If the following URL was submitted it would be catched by the stated route:
 
 If the controller action looked like this:
 ```java
-public class SomeController extends AppController {
+public class SomeController extends ApplicationController {
     public void getLang() {
         respond().text("language is {0} - param id: {1}", language(), param("long_id"));
     }

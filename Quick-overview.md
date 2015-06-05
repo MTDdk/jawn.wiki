@@ -43,7 +43,7 @@ Other configuration classes can be added for controlling URL-routes, database co
 ## [Controllers](Controllers)
 The *controller* part of MVC, always located in the package structure `app.controllers`.
 
-The naming convention is to always end a controller with **Controller** and extending `AppController`.
+The naming convention is to always end a controller with **Controller** and extending `ApplicationController`.
 This is what the framework is looking for.
 
 ## Models

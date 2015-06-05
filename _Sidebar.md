@@ -16,6 +16,7 @@
   * [Application wide context](Application-wide-context)
     * [Localisation](Application-wide-context#localisation)
 * More
-  * [Image manipulation](Image-manipulation)  
+  * [Image manipulation](Image-manipulation)
+  * [Controller cheat sheet](Controller-cheat-sheet)
 * Setting up servers
   * [Using Jetty](Using-Jetty)

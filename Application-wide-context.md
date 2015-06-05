@@ -11,7 +11,7 @@ public class AppBootstrap extends Bootstrap {
 Everything in the `AppContext` can then be retrieved from every controller:
 
 ```java
-public class IndexController extends AppController {
+public class IndexController extends ApplicationController {
     public void index(){
          view("framework_name", appContext().get("app_name"));
     }

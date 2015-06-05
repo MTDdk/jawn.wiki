@@ -83,7 +83,7 @@ to use.
 Whenever you need to use your injections, you can simply state the service inside your controller
 using annotations provided by Google Guice
 ```java
-public class MovieController extends AppController {
+public class MovieController extends ApplicationController {
     
     @Inject // injects fields on the fly
     MoviesDB movies;

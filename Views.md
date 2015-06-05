@@ -103,7 +103,7 @@ http://host:port/movies/newest
 
 Translates to:
 ```java
-public class MoviesController extends AppController {
+public class MoviesController extends ApplicationController {
     public void getNewest() {}
 }
 ```
@@ -185,7 +185,7 @@ When declaring stylesheets and javascript files for your webpage, you can of cou
 main layout, but if your webpages needs different combinations of includes, 
 it can quickly become heavy to load pages, if even the most minimal of pages have to include every script and style needed for all the pages in your webapp.
 
-This problem is addressed by **yawn** in special `site.json` files.
+This problem is addressed by **jawn** in special `site.json` files.
 In these you can put the javascript files and stylesheets needed in the context of the folder in which they are placed.
 
 So a `site.json` placed next to the main layout in the root of the `WEB-INF/views` 
