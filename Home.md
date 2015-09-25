@@ -9,7 +9,7 @@ that you can do it almost in your sleep.
 I was tired of the limits and troublesome HTML tags of standard JSPs,
 and not satisfied with existing frameworks, so I set down in the endeavour of 
 combining technologies to get close to a full stack web development 
-platform with all the features I thought a web framework should have:
+platform with all the features I believe a web framework should have:
 
 * **Fewer extensive XML files for configuration**. Preferring to get as much into the code as possible.
 * **Exert convention over configuration**. Whenever the framework needs guidance it ought to be by convention - hopefully this will increase readability.
