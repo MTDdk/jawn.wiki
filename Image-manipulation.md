@@ -24,10 +24,10 @@ image(String)
 Once wrapped you get access to a builder with the possibility of chaining commands:
 ```java
 String pathToThumb = image(serverPath)
-								.crop(x,y,w,h)
-								.resize(desiredWidth, desiredHeight)
-								.append("_thumb")
-								.save();
+			.crop(x,y,w,h)
+			.resize(desiredWidth, desiredHeight)
+			.append("_thumb")
+			.save();
 ```
 
 ## Resize

@@ -4,14 +4,14 @@ Much inspired by *Grails* and works to some extend like *Spring Controllers*
 ## Introduction
 A simple controller looks like this:
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
    public void index(){}
 }
 ```
 
 `public void index(){}` is always implicit set, so this is similar:
 ```java
-public class MovieController extends ApplicationController {}
+public class MovieController extends Controller {}
 ```
 
 This controller would be mapped to the following URL:
@@ -32,7 +32,7 @@ Actions have a special naming convention in order to break with having annotatio
 
 This means that an action has to have its HTTP method as a part of its name:
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
    public void getMovie() {}
    public void postMovie() {}
    public void deleteMovie() {}
@@ -53,26 +53,26 @@ If the controller is placed in a subpackage, then this is reflected in the URL t
 
 ```java
 package app.controllers;
-public class MovieController extends ApplicationController {}
+public class MovieController extends Controller {}
  => http://host:port/movie
 ```
 ```java
 package app.controllers.sub;
-public class HelloController extends ApplicationController {}
+public class HelloController extends Controller {}
  => http://host:port/sub/hello
 ```
 
 Furthermore, the *CamelCase* naming of a controller is interchangeable translated into *underscore_case* **or** *hyphen-case* in the URL:
 ```java
 package app.controllers;
-public class WhatIsUpController extends ApplicationController {} 
+public class WhatIsUpController extends Controller {} 
 ```
 ` => http://host:port/what_is_up` *or* `http://host:port/what-is-up`
 
 Another example:
 ```java
 package app.controllers.danish;
-public class LocalMoviesController extends ApplicationController {}
+public class LocalMoviesController extends Controller {}
 ```
 ` => http://host:port/danish/local_movies` *or* `http://host:port/danish/local-movies`
 
@@ -83,7 +83,7 @@ More on how controller actions are mapped to views can be studied in the [views 
 Every controller action has the method `view(name, value)`, which is used to send data of any type to the view.
 
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
 	public void index() {
 		// do some work
 		view("title", "Movie title");
@@ -106,7 +106,7 @@ needs to be something else than standard.
 UTF-8 will always be set in [Application context](Application-wide-context) if nothing else is specified by the user,
 but this can be overridden by a single controller likes so:
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
 	@Override
     protected String getEncoding() {
     	return StandardCharsets.ISO_8859_1.toString();
@@ -118,7 +118,7 @@ This will set the encoding for every action of this controller (and subcontrolle
 
 It is also possible to set the encoding for just a single action:
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
 	public void getEnc() {
         encoding("UTF-16");
         respond().text("Encoding differently");
@@ -139,7 +139,7 @@ First off, *parameter* in this framework covers both URL parameters and *POST*ed
 
 ### Single parameter
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
 	public void index() {
 		String name = param("name");
 	}
@@ -153,7 +153,7 @@ when working with parameters that essentially are a map of lists.
 The `MultiList` wraps all of this and lets you get the first or last element associated with a given parameter.
 
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
 	public void index() {
 		MultiList<String> params = params();
 		String movie = params.first("movie");
@@ -163,7 +163,7 @@ public class MovieController extends ApplicationController {
 
 ### All values for a single parameter
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
 	public void index() {
 		List<String> names = params("name");
 	}
@@ -178,7 +178,7 @@ http://host:port/movie?param1=key1&param1=key12&name=Keegan&first=Carl
 ```
 
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
 	public void index() {
 		String paramString = paramsAsUrlString();
 		// evaluates to:
@@ -202,7 +202,7 @@ can be sent by any means of *POST*ing.
 To retrieve all the data from a POST or PUT, use the `multipartFormItems()`.
 
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
 	public void postMovieImage() {
 		MultiList<FormItem> items = multipartFormItems();
 		// process items
@@ -230,7 +230,7 @@ For more on the possibilities with images, see [Image manipulation](Image-manipu
 Sending a file to the client can be done in multiple ways depending on how the file has been obtained.
 
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
 	public void getInfo() {
 		File f = /*obtain file*/;
 		sendFile(f).contentType("application/pdf").status().ok();
@@ -239,7 +239,7 @@ public class MovieController extends ApplicationController {
 ```
 
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
 	public void getInfo() {
 		byte[] b = /*obtain bytes*/;
 		outputStream("application/pdf").write(b);
@@ -248,7 +248,7 @@ public class MovieController extends ApplicationController {
 ```
 
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
 	public void getInfo() {
 		InputStream[] in = /*obtain stream*/;
 		streamOut(in)
@@ -263,7 +263,7 @@ public class MovieController extends ApplicationController {
 ## AJAX
 ### Detecting if a request is AJAX
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
 	public void index() {
 		if (isXhr()) {
 			// ajax request
@@ -280,7 +280,7 @@ minor information or information in a different format.
 
 #### Text
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
 	public void postMovie() {
 		// do work
 		respond().text("went fine").contentType("text/plain");
@@ -299,7 +299,7 @@ with arguments injected at runtime.
 
 #### JSON
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
 	public void getMovie() {
 		Movie m = new Movie("Guardians of the Galaxy", 2014);
 		respond().json(m); // sets the content-type to application/json
@@ -309,7 +309,7 @@ public class MovieController extends ApplicationController {
 
 #### XML
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
 	public void getMovie() {
 		Movie m = new Movie("Guardians of the Galaxy", 2014);
 		respond().xml(m); // sets the content-type to application/xml
@@ -361,7 +361,7 @@ You just plug in to it with a logging framework of your choice.
 When sending a respond of any kind in the controller actions you sometimes have to state whether something went well
 or failed somehow. This is done by using HTTP status codes, and **jawn** has some quick access methods for this:
 ```java
-public class MovieController extends ApplicationController {
+public class MovieController extends Controller {
 	public void postMovie() {
 		// do work
 		if (ok)

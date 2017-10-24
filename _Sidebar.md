@@ -17,6 +17,7 @@
     * [Localisation](Application-wide-context#localisation)
   * [Security](Security)
 * More
+  * [Cache](Cache)
   * [Image manipulation](Image-manipulation)
   * [Controller cheat sheet](Controller-cheat-sheet)
   * [Override implementations](Overrides)
