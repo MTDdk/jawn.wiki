@@ -18,6 +18,7 @@
   * [Security](Security)
 * More
   * [Cache](Cache)
+  * [Session](Session)
   * [Image manipulation](Image-manipulation)
   * [Controller cheat sheet](Controller-cheat-sheet)
   * [Override implementations](Overrides)

@@ -55,5 +55,5 @@ T computeIfAbsent(String key, int seconds, Supplier<T> supplier);
 In *jawn.properties*:
 ```
 cache.implementation=<fully qualified class name>
-cache.default_expiration=<time> // "3h" or "4m" or "10s"
+cache.default_expiration=<time> // 3h or 4m or 10s
 ```
