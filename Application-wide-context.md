@@ -36,6 +36,7 @@ context.setEncoding("UTF-8"); // this is the standard encoding
 context.setSupportedLanguages("en", "de", "fr");
 ```
 
+<!--
 ## Localisation
 Setting the supported languages enables the notion of localisation of webpages.
 The strings can, in principle, be of any language format, but given the strings are used directly in the URL,
@@ -48,3 +49,5 @@ http://host:port/de/movies
 http://host:port/fr/movies
 ```
 These URLs becomes allowed and will set the `language()` available in the *Controller*, and if no language is set in the URL, it will default to the first stated language.
+
+-->

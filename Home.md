@@ -25,6 +25,13 @@ This framework combines a series of other tools in the attempt to reach these go
 ## Get it
 Current version: [![Maven Central](https://maven-badges.herokuapp.com/maven-central/net.javapla.jawn/jawn/badge.svg)](https://maven-badges.herokuapp.com/maven-central/net.javapla.jawn/jawn-core)
 
+
+### Gradle
+```groovy
+compile "net.javapla.jawn:jawn:$version"
+```
+
+
 ### Maven
 ```xml
 <dependency>
@@ -33,12 +40,6 @@ Current version: [![Maven Central](https://maven-badges.herokuapp.com/maven-cent
   <version>${version}</version>
 </dependency>
 ```
-
-### Gradle
-```groovy
-compile "net.javapla.jawn:jawn:$version"
-```
-
 
 
 ## Acknowledgement
