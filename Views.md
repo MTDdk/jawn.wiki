@@ -174,7 +174,7 @@ It contains the following properties:
 * `site.language` - if enabled in [AppContext](Application-wide-context)
 
 
-If provided in the [site.json](#sitejson):
+If provided in the [site.json](Views#sitejson):
 * `site.title` - a string to be used in the template.
 * `site.scripts` - a compiled list of the javascripts given.
 * `site.styles` - a compiled list of the given stylesheets.

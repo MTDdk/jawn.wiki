@@ -1,9 +1,11 @@
-# java-web-planet
+# jawn
 
-**java-web-planet** strives to be a simple library for web MVC development. 
+**jawn** strives to be a simple framework for web MVC development.
 
-It is abbreviated "**jawn**", which is a homophone of "yawn", as this project is supposed to be so simple to use
-that you can do it almost in your sleep.
+ 
+It is an abbreviation of the original title: "_java-web-planet_", and pronounced like the
+homophone of "yawn", as this project is supposed to be so simple to use that you can do it almost
+in your sleep.
 
 ## Personal motivation
 I was tired of the limits and troublesome HTML tags of standard JSPs,
@@ -12,12 +14,14 @@ combining technologies to get close to a full stack web development
 platform with all the features I believe a web framework should have:
 
 * **Fewer extensive XML files for configuration**. Preferring to get as much into the code as possible.
-* **Exert convention over configuration**. Whenever the framework needs guidance it ought to be by convention - hopefully this will increase readability.
-* **Keep close to Java standards**. The framework is useless if it is just another language you have to learn,
+* **Exert convention over configuration**. Whenever the framework needs guidance it ought to be by convention - hopefully this will increase readability and productivity.
+* **Keep close to Java standards**. The framework is useless if it is just another 
+language you have to learn,
 and is not something you can use in an existing environment/container.
 * **Commonly needed functionality in one place**. I often have the need for image manipulation, JSON-marshalling, AJAX, and many other things.
 * **Extremely close to full stack web development**. The development has to be seamless, and it should be possible to 
 deploy the service either as a self-contained service or as a part of a container.
+* **Pluginable**. Developers ought to be able to write their own plugins - either for extending existing functionality, or to overwrite standard behaviour.
 
 This framework combines a series of other tools in the attempt to reach these goals.
 
@@ -44,9 +48,5 @@ compile "net.javapla.jawn:jawn:$version"
 
 ## Acknowledgement
 This started out as a fork of [ActiveWeb](https://github.com/javalite/activeweb),
-but it has moved pretty far away from the original way of thinking of ActiveWeb
-when it comes to handling URLs, writing controllers and the inner workings.
-Also the notion of setting a controller to be RESTful has been removed.
-
-When this is said, however, much of the usage is the same, so is ought to be somewhat
-seamless to migrate from one to the other.
+but it has moved pretty far away from the original way of thinking of ActiveWeb, and 
+instead uses the mechanics from a range of Java frameworks.

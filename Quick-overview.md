@@ -2,33 +2,33 @@
 ## Typical structure of a jawn project 
 (See [jawn-simple](https://github.com/MTDdk/jawn-simple))
 ```
-+-- src
-|   \-- main
-|       +-- java
-|       |   \-- app
-|       |       +-- controllers
-|       |       |   +-- IndexController.java (standard)
-|       |       |   +-- MovieController.java
-|       |       |   \-- SomeController.java
-|       |       +-- models
-|       |       |   \-- Movie.java
-|       |       \-- SimpleMain.java (extends Jawn)
-|       \-- resources
-|           \-- jawn.properties
-\-- webapp
-    +-- css
-    +-- images
-    +-- js
-    +-- favico.ico
-    \-- views
-        +-- index
-        |   +-- index.st
-        |   \-- redirect.st (referenced by action)
-        +-- movie
-        |   \-- list.st 
-        +-- some
-        |   \-- index.st
-        \-- index.html.st (default layout)
+\-- src
+    \-- main
+        +-- java
+        |   \-- app
+        |       +-- controllers
+        |       |   +-- IndexController.java (standard)
+        |       |   +-- MovieController.java
+        |       |   \-- SomeController.java
+        |       +-- models
+        |       |   \-- Movie.java
+        |       \-- SimpleMain.java (extends Jawn)
+        \-- resources
+            +-- jawn.properties
+            \-- webapp
+                +-- css
+                +-- images
+                +-- js
+                +-- favico.ico
+                \-- views
+                    +-- index
+                    |   +-- index.html.st
+                    |   \-- redirect.st (referenced by action)
+                    +-- movie
+                    |   \-- list.st 
+                    +-- some
+                    |   \-- index.st
+                    \-- index.html.st (default layout)
 ```
 ## Entry point
 
